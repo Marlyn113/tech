@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>form</title>
+    <link rel="icon" href="static/images/facebook.png" type="image/png">
+</head>
+<body>
+<h2>Student registration form</h2>
+<form action="">
+    <fieldset>
+        <legend>Student details</legend>
+    <label for="fullname">Fullname</label>
+    <input type="text" id="fullname" name="fullname" ><br><br>
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" ><br><br>
+    <label for="phone">Phone number</label>
+    <input type="tel" id="phone" name="phone" pattern="^\+2547\d{8}$" placeholder="+2547XXXXXXXX" required><br><br>
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" ><br><br>
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="birthday" ><br><br>
+    <label >Gender</label><br><br>
+    <!--radio button-->
+    <label for="female">Female</label>
+    <input type="radio" id="female" name="gender" value="female"><br><br>
+    <label for="m">Male</label>
+    <input type="radio" id="m" name="gender" value="male"><br><br>
+    <label for="other">Other</label>
+    <input type="radio" id="other" name="gender" value="other"><br><br>
+    </fieldset>
+    <!-- checkbox -->
+    <fieldset>
+        <legend>Academic information</legend>
+    <label>interests</label><br>
+    <label for="hobby">hobby</label><br>
+    <input type="checkbox" id="hobby"  value="hobby"><br><br>
+    <label for="sport">Sport</label><br>
+    <input type="checkbox" id="sport"  value="sport"><br><br>
+    <label for="car">Car</label><br>
+    <input type="checkbox" id="car"  value="car"><br><br>
+    <!-- select -->
+    <label>Course</label>
+    <select id="course">
+
+        <option value="web development">Web development</option>
+        <option value="software development">Software development</option>
+        <option value="computer science">Computer science</option>
+        <option value="cyber security">Cyber security</option>
+    </select><br>
+
+    <textarea cols="30" rows="10" placeholder="Tell as about yourself"></textarea><br><br>
+    <label for="file">upload file</label>
+    <input type="file" id="file" accept=".jpg,.jpeg,.png"><br><br>
+    </fieldset>
+
+    <button type="submit">Register</button>
+    <button type="reset">Clear</button>
+</form>
+
+</body>
+</html>

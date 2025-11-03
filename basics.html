@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+<h1 style="color:red">web development</h1>
+<p><sub>web development</sub> is the creation of <strong>websites where we have the front-end</strong> and backend</p>
+<h2>front-end development</h2>
+<img src="static/images/front-end_dev.jpg" alt="front-end development">
+<p>front-end focuses on what the website <em>user sees and interacts with</em>.</p>
+<img src="static/images/webdev.jpeg" alt="web design">
+
+<ol>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ol>
+<h2>Back-end development</h2>
+<ol type="i">
+    <li>PHP</li>
+    <li>MySQL</li>
+    <li>Node.js</li>
+</ol>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dam0GPOAvVI?si=eLvaegtytItn3qh7&amp;start=1926" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<h2>Registration Form</h2>
+
+  <form action="/submit" method="POST">
+    <label for="fname">First Name:</label><br>
+    <input type="text" id="fname" name="fname" required placeholder="Enter your first name"><br><br>
+
+    <label for="lname">Last Name:</label><br>
+    <input type="text" id="lname" name="lname" required placeholder="Enter your last name"><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required placeholder="Enter your email"><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" required placeholder="Enter your password"><br><br>
+
+    <label for="gender">Gender:</label><br>
+    <select id="gender" name="gender" required>
+      <option value="">--Select--</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <label>Interests:</label><br>
+    <input type="checkbox" id="coding" name="interest" value="coding">
+    <label for="coding">Coding</label><br>
+    <input type="checkbox" id="reading" name="interest" value="reading">
+    <label for="reading">Reading</label><br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Clear">
+  </form>
+
+</body>
+</html>
+🧩 Notes:
+action="/submit" → replace this with your backend route (e.g., /register or a PHP/Flask/Node endpoint).
+
+method="POST" → sends data securely to the server.
+
+Includes text, email, password, select, and checkbox fields.
+
+Has submit and reset buttons.
+
+Would you like me to make it styled with CSS (e.g., centered, modern look with rounded boxes and colors)?
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
